@@ -1,0 +1,123 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "title": "Level 1: Python Basics",
+      "description": "Start your journey with the basics of Python.",
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Lesson 1: Hello World",
+          "tasks": [
+            {
+              "id": 1,
+              "type": "theory",
+              "content": "Welcome to Python! Python is a powerful programming language. Let's start by saying hello. The `print()` function is used to output text to the screen.",
+              "example": "print('Hello, World!')"
+            },
+            {
+              "id": 2,
+              "type": "code",
+              "instruction": "Write a program that prints 'Hello, Python!' to the console.",
+              "initialCode": "# Write your code here\n",
+              "expectedOutput": "Hello, Python!\n",
+              "hint": "Use print('Hello, Python!')"
+            },
+            {
+              "id": 3,
+              "type": "theory",
+              "content": "Great! You can print numbers too. Just put the number inside the parentheses.",
+              "example": "print(123)"
+            },
+            {
+              "id": 4,
+              "type": "code",
+              "instruction": "Print the number 2025.",
+              "initialCode": "",
+              "expectedOutput": "2025\n",
+              "hint": "print(2025)"
+            },
+            {
+              "id": 5,
+              "type": "theory",
+              "content": "You can do math inside print! `print(2 + 2)` will output `4`.",
+              "example": "print(5 + 5)"
+            },
+            {
+              "id": 6,
+              "type": "code",
+              "instruction": "Calculate and print the sum of 10 and 20.",
+              "initialCode": "",
+              "expectedOutput": "30\n",
+              "hint": "print(10 + 20)"
+            },
+            {
+              "id": 7,
+              "type": "theory",
+              "content": "Strings (text) need quotes. Numbers don't. If you put quotes around numbers, they become text.",
+              "example": "print('100') # This is text\nprint(100)   # This is a number"
+            },
+            {
+              "id": 8,
+              "type": "code",
+              "instruction": "Print the result of 100 minus 50.",
+              "initialCode": "",
+              "expectedOutput": "50\n",
+              "hint": "print(100 - 50)"
+            }
+          ]
+        },
+        {
+            "id": 2,
+            "title": "Lesson 2: Variables",
+            "tasks": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Level 2: Control Flow",
+      "lessons": []
+    },
+    {
+      "id": 3,
+      "title": "Level 3: Data Structures",
+      "lessons": []
+    },
+    {
+        "id": 4,
+        "title": "Level 4: Functions",
+        "lessons": []
+    },
+    {
+        "id": 5,
+        "title": "Level 5: Modules",
+        "lessons": []
+    },
+    {
+        "id": 6,
+        "title": "Level 6: File I/O",
+        "lessons": []
+    },
+    {
+        "id": 7,
+        "title": "Level 7: OOP Basics",
+        "lessons": []
+    },
+    {
+        "id": 8,
+        "title": "Level 8: Advanced OOP",
+        "lessons": []
+    },
+    {
+        "id": 9,
+        "title": "Level 9: Game Dev 2D (Pygame)",
+        "lessons": []
+    },
+    {
+        "id": 10,
+        "title": "Level 10: Game Dev 3D & Apps",
+        "lessons": []
+    }
+  ]
+}
